@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Video Calling App</title>
+
+    <link rel="stylesheet" href="/style.css">
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/main.js" defer></script>
+</head>
+<body>
+
+    <main class="main-container">
+
+        <aside class="caller-list-wrapper">
+
+            <h1 class="caller-list-heading h-font">Contacts</h1>
+
+            <ul id="allusers" class="caller-list"></ul>
+
+        </aside>
+
+        <section class="video-call-container">
+
+            <div class="username-input">
+
+                <input
+                    id="username"
+                    type="text"
+                    placeholder="Enter your username"
+                    autocomplete="off"
+                >
+
+                <button id="create-user" type="button">
+                    Create User
+                </button>
+
+            </div>
+
+            <div class="video-streams">
+
+                <div class="local-video">
+
+                    <video
+                        id="local-video"
+                        autoplay
+                        muted
+                        playsinline
+                    ></video>
+
+                </div>
+
+                <div class="remote-video">
+
+                    <video
+                        id="remote-video"
+                        autoplay
+                        playsinline
+                    ></video>
+
+                </div>
+
+            </div>
+
+            <div class="call-controls">
+
+                <button
+                    id="end-call-btn"
+                    class="call call-disconnect d-none"
+                    type="button"
+                    title="End Call"
+                >
+                    <img src="/images/end.svg" alt="End Call">
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
